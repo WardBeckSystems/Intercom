@@ -1,0 +1,15 @@
+# 860693 - NBC TV - MICROCOM STUDIO 3K INTERCONNECT SCHEMATICS
+
+Ward-Beck Systems job **860693**, 1986\|19 (intercom).
+
+In the archive: [1980-1989/860693 - NBC TV - MICROCOM STUDIO 3K INTERCONNECT SCHEMATICS](https://wardbecksystems.github.io/WBSps.ca/2026/Consoles/1980-1989/860693%20-%20NBC%20TV%20-%20MICROCOM%20STUDIO%203K%20INTERCONNECT%20SCHEMATICS/index.html)
+
+Scans, photos and PDFs stay offline; the notes (`.md`, the text read from each page) are here.
+
+## Files
+
+- [1986 - 860693 - Binder spine - NBC TV - MICROCOM STUDIO 3K INTERCONNECT SCHEMATICS (01).jpg](1986%20-%20860693%20-%20Binder%20spine%20-%20NBC%20TV%20-%20MICROCOM%20STUDIO%203K%20INTERCONNECT%20SCHEMATICS%20%2801%29.jpg.md)
+- [1986 - 860693 - Binder spine - NBC TV - MICROCOM STUDIO 3K INTERCONNECT SCHEMATICS (02).jpg](1986%20-%20860693%20-%20Binder%20spine%20-%20NBC%20TV%20-%20MICROCOM%20STUDIO%203K%20INTERCONNECT%20SCHEMATICS%20%2802%29.jpg.md)
+
+---
+© Ward-Beck Systems · archive by Anthony Peter Kuzub · [WBSps.ca](https://WBSps.ca)

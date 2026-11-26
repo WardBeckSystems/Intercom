@@ -1,0 +1,18 @@
+# 890068 - CBC - STUDIO 1 12x12 INTERCOM MATRIX
+
+Ward-Beck Systems job **890068**, 1989\|22 (intercom).
+
+In the archive: [1980-1989/890068 - CBC - STUDIO 1 12x12 INTERCOM MATRIX](https://wardbecksystems.github.io/WBSps.ca/2026/Consoles/1980-1989/890068%20-%20CBC%20-%20STUDIO%201%2012x12%20INTERCOM%20MATRIX/index.html)
+
+Scans, photos and PDFs stay offline; the notes (`.md`, the text read from each page) are here.
+
+## Files
+
+- [1989 - 890068 - Binder spine - CBC - STUDIO 1 12x12 INTERCOM MATRIX (01).jpg](1989%20-%20890068%20-%20Binder%20spine%20-%20CBC%20-%20STUDIO%201%2012x12%20INTERCOM%20MATRIX%20%2801%29.jpg.md)
+- [1989 - 890068 - Binder spine - CBC - STUDIO 1 12x12 INTERCOM MATRIX (02).jpg](1989%20-%20890068%20-%20Binder%20spine%20-%20CBC%20-%20STUDIO%201%2012x12%20INTERCOM%20MATRIX%20%2802%29.jpg.md)
+- [1989 - 890068 - Binder spine - CBC - STUDIO 1 12x12 INTERCOM MATRIX (03).jpg](1989%20-%20890068%20-%20Binder%20spine%20-%20CBC%20-%20STUDIO%201%2012x12%20INTERCOM%20MATRIX%20%2803%29.jpg.md)
+- [1989 - 890068 - Binder spine - CBC - STUDIO 1 12x12 INTERCOM MATRIX (04).jpg](1989%20-%20890068%20-%20Binder%20spine%20-%20CBC%20-%20STUDIO%201%2012x12%20INTERCOM%20MATRIX%20%2804%29.jpg.md)
+- [1989 - 890068 - Binder spine - CBC - STUDIO 1 12x12 INTERCOM MATRIX (05).jpg](1989%20-%20890068%20-%20Binder%20spine%20-%20CBC%20-%20STUDIO%201%2012x12%20INTERCOM%20MATRIX%20%2805%29.jpg.md)
+
+---
+© Ward-Beck Systems · archive by Anthony Peter Kuzub · [WBSps.ca](https://WBSps.ca)
