@@ -1,0 +1,92 @@
+{
+ "drawing": "Consoles/1990-1999/940243/1994 - 940243-04-004 - IPH-1E MODIFIED IFB BELTPACK OUTLINE - ISS 1.jpg",
+ "version": 1,
+ "trace": "_traces/146529e1a8185eba.svg",
+ "sheet": {
+  "number": "B 940243-04-004",
+  "title": "IPH-1E / MODIFIED IFB BELTPACK / OUTLINE",
+  "dtype": "04",
+  "type": "layout",
+  "size": "B",
+  "size_assumed": false,
+  "rotate": 0,
+  "px": [2000, 1414],
+  "mm": [431.8, 305.3],
+  "mm_per_px": 0.2159
+ },
+ "units": "mm; x right, y up from the sheet's lower-left corner (as in the (traced).dxf)",
+ "bbox": [30.9, 9.7, 431.8, 298.6],
+ "outlines": {
+  "line": {"rings": 208, "straight": {"n": 1782, "mm": 5803.3}, "curved": {"n": 384, "mm": 739.2}},
+  "text": {"rings": 179, "straight": {"n": 1201, "mm": 1305.4}, "curved": {"n": 352, "mm": 485.6}},
+  "tb": {"rings": 2, "straight": {"n": 40, "mm": 94.3}, "curved": {"n": 2, "mm": 3.0}}
+ },
+ "circles": [
+  {"c": [342.7, 144.0], "r": 7.6, "kind": "circle", "span": 360, "from": ["outline"], "stroke": 1.9},
+  {"c": [376.4, 143.8], "r": 7.0, "kind": "circle", "span": 360, "from": ["outline"], "stroke": 0.7},
+  {"c": [342.9, 144.1], "r": 6.3, "kind": "circle", "span": 360, "from": ["outline (one edge)"]},
+  {"c": [94.9, 152.4], "r": 3.7, "kind": "circle", "span": 360, "from": ["outline"], "stroke": 0.8},
+  {"c": [94.9, 152.4], "r": 2.8, "kind": "circle", "span": 360, "from": ["outline (one edge)"]},
+  {"c": [108.7, 134.3], "r": 2.6, "kind": "circle", "span": 360, "from": ["outline"], "stroke": 0.4},
+  {"c": [36.7, 154.3], "r": 2.6, "kind": "circle", "span": 360, "from": ["outline"], "stroke": 0.4},
+  {"c": [395.3, 134.0], "r": 2.6, "kind": "circle", "span": 360, "from": ["outline"], "stroke": 0.4},
+  {"c": [323.4, 134.1], "r": 2.6, "kind": "circle", "span": 360, "from": ["outline"], "stroke": 0.4},
+  {"c": [395.3, 153.9], "r": 2.6, "kind": "circle", "span": 360, "from": ["outline"], "stroke": 0.4},
+  {"c": [36.7, 134.4], "r": 2.6, "kind": "circle", "span": 360, "from": ["outline"], "stroke": 0.4},
+  {"c": [323.5, 154.0], "r": 2.6, "kind": "circle", "span": 360, "from": ["outline"], "stroke": 0.4},
+  {"c": [108.7, 154.2], "r": 2.6, "kind": "circle", "span": 360, "from": ["outline"], "stroke": 0.4},
+  {"c": [354.6, 152.4], "r": 2.0, "kind": "circle", "span": 360, "from": ["outline (one edge)"]},
+  {"c": [331.3, 136.0], "r": 2.0, "kind": "circle", "span": 360, "from": ["outline (one edge)"]},
+  {"c": [364.4, 144.0], "r": 2.0, "kind": "circle", "span": 360, "from": ["outline (one edge)"]},
+  {"c": [387.7, 144.0], "r": 2.0, "kind": "circle", "span": 360, "from": ["outline (one edge)"]},
+  {"c": [94.9, 135.8], "r": 1.9, "kind": "circle", "span": 360, "from": ["outline (one edge)"]}
+ ],
+ "boxes": [
+  {"mm": [175.3, 144.4, 276.1, 162.4], "w": 100.8, "h": 18.0, "from": "ring"},
+  {"mm": [326.7, 131.1, 359.3, 157.4], "w": 32.6, "h": 26.3, "from": "ring"},
+  {"mm": [362.3, 135.6, 389.9, 152.2], "w": 27.6, "h": 16.6, "from": "ring"},
+  {"mm": [175.3, 125.9, 276.1, 144.2], "w": 100.8, "h": 18.4, "from": "ring"},
+  {"mm": [347.4, 121.8, 371.6, 125.4], "w": 24.2, "h": 3.7, "from": "ring"},
+  {"mm": [347.4, 119.4, 371.6, 121.6], "w": 24.2, "h": 2.2, "from": "ring"}
+ ],
+ "text": {
+  "words": 29,
+  "lines": [
+   {"mm": [66.7, 174.4, 80.1, 178.8], "text": "3.75 in"},
+   {"mm": [217.8, 174.4, 228.0, 180.0], "text": "4.75"},
+   {"mm": [64.6, 170.6, 81.2, 174.9], "text": "(95 Mm)"},
+   {"mm": [214.6, 170.1, 236.2, 175.6], "text": "(121 mm)"},
+   {"mm": [331.2, 157.6, 354.9, 161.4], "text": "CAUTION 32v"},
+   {"mm": [367.9, 155.0, 384.1, 159.3], "text": "HEADSET"},
+   {"mm": [125.0, 144.2, 135.8, 148.5], "text": ".65 in"},
+   {"mm": [99.3, 140.3, 112.5, 145.1], "text": "IPH-1E"},
+   {"mm": [129.3, 140.3, 138.0, 144.2], "text": "mm)"},
+   {"mm": [70.0, 128.5, 75.8, 131.6], "text": "OFF"},
+   {"mm": [46.4, 127.2, 54.0, 129.3], "text": "LEVEL"},
+   {"mm": [88.3, 126.3, 101.7, 130.1], "text": "HEADSET"},
+   {"mm": [339.2, 126.3, 351.7, 130.1], "text": "POWER"},
+   {"mm": [60.7, 104.3, 81.2, 109.1], "text": "TOP VIEW"},
+   {"mm": [215.0, 104.7, 236.6, 109.5], "text": "SIDE VIEW"},
+   {"mm": [346.3, 103.6, 375.5, 109.1], "text": "BOTTOM VIEW"},
+   {"mm": [343.5, 33.5, 360.3, 37.3], "text": "WBS"},
+   {"mm": [364.7, 33.5, 416.5, 37.8], "text": "WARD-BECK SYSTEMS"},
+   {"mm": [372.2, 25.9, 384.1, 30.2], "text": "IPH-1E"},
+   {"mm": [354.9, 20.5, 401.4, 25.0], "text": "MODIFIED IFB BELTPACK"},
+   {"mm": [370.5, 15.8, 386.2, 20.1], "text": "OUTLINE"},
+   {"mm": [345.2, 8.6, 374.4, 13.0], "text": "940243-04-004"},
+   {"mm": [403.5, 8.6, 411.1, 13.0], "text": "ISS."}
+  ]
+ },
+ "title_block": {"mm": [334.9, 27.4, 425.1, 43.9], "from": "title-block words (training set)", "text": ["WBS", "WARD-BECK SYSTEMS", "IPH-1E"]},
+ "dots": [{"c": [343.7, 147.6], "r": 0.7, "lines": 0}, {"c": [375.5, 147.5], "r": 0.7, "lines": 0}],
+ "summary": [
+  "- **Sheet:** layout B 940243-04-004, size B 432 × 305 mm, 2000 × 1414 px traced (0.216 mm/px)",
+  "- **Ink extent:** 31–432 mm across, 10–299 mm up",
+  "- **Outlines:** line 208 rings, 1,782 straight (5,803 mm) / 384 curved (739 mm); text 179 rings, 1,201 straight (1,305 mm) / 352 curved (486 mm); tb 2 rings, 40 straight (94.3 mm) / 2 curved (3.0 mm)",
+  "- **Circles and arcs:** 18 circles, 0 arcs; largest r 7.6 @ (342.7, 144.0), r 7.0 @ (376.4, 143.8), r 6.3 @ (342.9, 144.1), r 3.7 @ (94.9, 152.4)",
+  "- **Closed boxes:** 6",
+  "- **Dots (junctions):** 2",
+  "- **Words (OCR):** 29 in 23 lines: 3.75 in · 4.75 · (95 Mm) · (121 mm) · CAUTION 32v · HEADSET · .65 in · IPH-1E · mm) · OFF · LEVEL · HEADSET",
+  "- **Title block:** (335, 27)–(425, 44) mm: WBS · WARD-BECK SYSTEMS · IPH-1E"
+ ]
+}
