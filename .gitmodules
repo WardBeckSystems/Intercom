@@ -1,0 +1,6 @@
+[submodule "Microcom"]
+	path = Microcom
+	url = https://github.com/WardBeckSystems/Microcom.git
+[submodule "Microcom-Simulator"]
+	path = Microcom-Simulator
+	url = https://github.com/WardBeckSystems/Microcom-Simulator.git
