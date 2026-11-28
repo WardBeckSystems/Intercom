@@ -4,3 +4,246 @@
 [submodule "Microcom-Simulator"]
 	path = Microcom-Simulator
 	url = https://github.com/WardBeckSystems/Microcom-Simulator.git
+[submodule "860485 - CFTM TELEVISION - CUSTOM INTERCOM MATRIX"]
+	path = 860485 - CFTM TELEVISION - CUSTOM INTERCOM MATRIX
+	url = https://github.com/WardBeckSystems/INTERCOM.860485-CFTM-TELEVISION-CUSTOM-INTERCOM-MATRIX.git
+[submodule "860602 - WIOD-WAIA - CUSTOM INTERCOM MATRIX"]
+	path = 860602 - WIOD-WAIA - CUSTOM INTERCOM MATRIX
+	url = https://github.com/WardBeckSystems/INTERCOM.860602-WIOD-WAIA-CUSTOM-INTERCOM-MATRIX.git
+[submodule "860693 - NBC TV - MICROCOM STUDIO 3K INTERCONNECT SCHEMATICS"]
+	path = 860693 - NBC TV - MICROCOM STUDIO 3K INTERCONNECT SCHEMATICS
+	url = https://github.com/WardBeckSystems/INTERCOM.860693-NBC-TV-MICROCOM-STUDIO-3K-INTERCONNECT-SCHEMATICS.git
+[submodule "860800"]
+	path = 860800
+	url = https://github.com/WardBeckSystems/INTERCOM.860800.git
+[submodule "870126 - CANADIAN BROADCASTING CORPORATION - INTERCOM MATRIX"]
+	path = 870126 - CANADIAN BROADCASTING CORPORATION - INTERCOM MATRIX
+	url = https://github.com/WardBeckSystems/INTERCOM.870126-CANADIAN-BROADCASTING-CORPORATION-INTERCOM-MATRIX.git
+[submodule "870168 - CFRE TELEVISION - CUSTOM INTERCOM MATRIX"]
+	path = 870168 - CFRE TELEVISION - CUSTOM INTERCOM MATRIX
+	url = https://github.com/WardBeckSystems/INTERCOM.870168-CFRE-TELEVISION-CUSTOM-INTERCOM-MATRIX.git
+[submodule "870200 - CFPL-TV - CUSTOM MICROCOM SYSTEM"]
+	path = 870200 - CFPL-TV - CUSTOM MICROCOM SYSTEM
+	url = https://github.com/WardBeckSystems/INTERCOM.870200-CFPL-TV-CUSTOM-MICROCOM-SYSTEM.git
+[submodule "870439 - TCN 9 SYDNEY - CUSTOM INTERCOM"]
+	path = 870439 - TCN 9 SYDNEY - CUSTOM INTERCOM
+	url = https://github.com/WardBeckSystems/INTERCOM.870439-TCN-9-SYDNEY-CUSTOM-INTERCOM.git
+[submodule "880323 - WCCO RADIO - CUSTOM INTERCOM MATRIX"]
+	path = 880323 - WCCO RADIO - CUSTOM INTERCOM MATRIX
+	url = https://github.com/WardBeckSystems/INTERCOM.880323-WCCO-RADIO-CUSTOM-INTERCOM-MATRIX.git
+[submodule "880478 - TCN-9 SYDNEY - CUSTOM MicroCOM II SYSTEM"]
+	path = 880478 - TCN-9 SYDNEY - CUSTOM MicroCOM II SYSTEM
+	url = https://github.com/WardBeckSystems/INTERCOM.880478-TCN-9-SYDNEY-CUSTOM-MicroCOM-II-SYSTEM.git
+[submodule "880545 - COMMUNICATIONS ENGINEERING - 48x48 MicroCOM SYSTEM"]
+	path = 880545 - COMMUNICATIONS ENGINEERING - 48x48 MicroCOM SYSTEM
+	url = https://github.com/WardBeckSystems/INTERCOM.880545-COMMUNICATIONS-ENGINEERING-48x48-MicroCOM-SYSTEM.git
+[submodule "880675 - ATLANTIC TV SYSTEM LIMITED - CUSTOM IFB"]
+	path = 880675 - ATLANTIC TV SYSTEM LIMITED - CUSTOM IFB
+	url = https://github.com/WardBeckSystems/INTERCOM.880675-ATLANTIC-TV-SYSTEM-LIMITED-CUSTOM-IFB.git
+[submodule "880851 - TV-3 NETWORK - PLANT 96 X 144 MICROCOM II SYSTEM - BOOK 1"]
+	path = 880851 - TV-3 NETWORK - PLANT 96 X 144 MICROCOM II SYSTEM - BOOK 1
+	url = https://github.com/WardBeckSystems/INTERCOM.880851-TV-3-NETWORK-PLANT-96-X-144-MICROCOM-II-SYSTEM-BOOK-1.git
+[submodule "880855 - TV-3 NETWORK WELLINGTON - MINICOM"]
+	path = 880855 - TV-3 NETWORK WELLINGTON - MINICOM
+	url = https://github.com/WardBeckSystems/INTERCOM.880855-TV-3-NETWORK-WELLINGTON-MINICOM.git
+[submodule "880857"]
+	path = 880857
+	url = https://github.com/WardBeckSystems/INTERCOM.880857.git
+[submodule "890009 - CBC EDMONTON - MICROCOM II SYSTEM"]
+	path = 890009 - CBC EDMONTON - MICROCOM II SYSTEM
+	url = https://github.com/WardBeckSystems/INTERCOM.890009-CBC-EDMONTON-MICROCOM-II-SYSTEM.git
+[submodule "890068 - CBC - STUDIO 1 12x12 INTERCOM MATRIX"]
+	path = 890068 - CBC - STUDIO 1 12x12 INTERCOM MATRIX
+	url = https://github.com/WardBeckSystems/INTERCOM.890068-CBC-STUDIO-1-12x12-INTERCOM-MATRIX.git
+[submodule "890276 - CKVR TELEVISION - 48 x 48 MicroCOM II SYSTEM"]
+	path = 890276 - CKVR TELEVISION - 48 x 48 MicroCOM II SYSTEM
+	url = https://github.com/WardBeckSystems/INTERCOM.890276-CKVR-TELEVISION-48-x-48-MicroCOM-II-SYSTEM.git
+[submodule "890291 - COMPLETE POST PRODUCTION - 48x48 MicroCOM II System"]
+	path = 890291 - COMPLETE POST PRODUCTION - 48x48 MicroCOM II System
+	url = https://github.com/WardBeckSystems/INTERCOM.890291-COMPLETE-POST-PRODUCTION-48x48-MicroCOM-II-System.git
+[submodule "890300 - MODERN VIDEOFILM - MiniCom"]
+	path = 890300 - MODERN VIDEOFILM - MiniCom
+	url = https://github.com/WardBeckSystems/INTERCOM.890300-MODERN-VIDEOFILM-MiniCom.git
+[submodule "890349 - WTBS TELEVISION - MICROCOM II SYSTEM"]
+	path = 890349 - WTBS TELEVISION - MICROCOM II SYSTEM
+	url = https://github.com/WardBeckSystems/INTERCOM.890349-WTBS-TELEVISION-MICROCOM-II-SYSTEM.git
+[submodule "890391 - MINICOM"]
+	path = 890391 - MINICOM
+	url = https://github.com/WardBeckSystems/INTERCOM.890391-MINICOM.git
+[submodule "890416 - GRC PRODUCTIONS - MINICOM"]
+	path = 890416 - GRC PRODUCTIONS - MINICOM
+	url = https://github.com/WardBeckSystems/INTERCOM.890416-GRC-PRODUCTIONS-MINICOM.git
+[submodule "890422 - TV-3 NETWORK CHRISTCHURCH - MINICOM"]
+	path = 890422 - TV-3 NETWORK CHRISTCHURCH - MINICOM
+	url = https://github.com/WardBeckSystems/INTERCOM.890422-TV-3-NETWORK-CHRISTCHURCH-MINICOM.git
+[submodule "890423 - TV-3 NETWORK - PARLIAMENT MINICOM"]
+	path = 890423 - TV-3 NETWORK - PARLIAMENT MINICOM
+	url = https://github.com/WardBeckSystems/INTERCOM.890423-TV-3-NETWORK-PARLIAMENT-MINICOM.git
+[submodule "890799 - GROUP W NEWS FEED - MINICOM"]
+	path = 890799 - GROUP W NEWS FEED - MINICOM
+	url = https://github.com/WardBeckSystems/INTERCOM.890799-GROUP-W-NEWS-FEED-MINICOM.git
+[submodule "890834 - CBC OTTAWA - MINICOM"]
+	path = 890834 - CBC OTTAWA - MINICOM
+	url = https://github.com/WardBeckSystems/INTERCOM.890834-CBC-OTTAWA-MINICOM.git
+[submodule "900170 - TV JOVEM PAN LTDA - CUSTOM MiniCOM"]
+	path = 900170 - TV JOVEM PAN LTDA - CUSTOM MiniCOM
+	url = https://github.com/WardBeckSystems/INTERCOM.900170-TV-JOVEM-PAN-LTDA-CUSTOM-MiniCOM.git
+[submodule "900172 - TV JOVEM PAN LTDA - 7012B INTERCOM MATRIX"]
+	path = 900172 - TV JOVEM PAN LTDA - 7012B INTERCOM MATRIX
+	url = https://github.com/WardBeckSystems/INTERCOM.900172-TV-JOVEM-PAN-LTDA-7012B-INTERCOM-MATRIX.git
+[submodule "900186 - TV JOVEM PAN LTDA - 7012B INTERCOM MATRIX"]
+	path = 900186 - TV JOVEM PAN LTDA - 7012B INTERCOM MATRIX
+	url = https://github.com/WardBeckSystems/INTERCOM.900186-TV-JOVEM-PAN-LTDA-7012B-INTERCOM-MATRIX.git
+[submodule "900359 - GRC PRODUCTIONS - 48 x 48 MicroCOM II SYSTEM"]
+	path = 900359 - GRC PRODUCTIONS - 48 x 48 MicroCOM II SYSTEM
+	url = https://github.com/WardBeckSystems/INTERCOM.900359-GRC-PRODUCTIONS-48-x-48-MicroCOM-II-SYSTEM.git
+[submodule "900436 - TV ONTARIO - MINICOM SYSTEM"]
+	path = 900436 - TV ONTARIO - MINICOM SYSTEM
+	url = https://github.com/WardBeckSystems/INTERCOM.900436-TV-ONTARIO-MINICOM-SYSTEM.git
+[submodule "910055"]
+	path = 910055
+	url = https://github.com/WardBeckSystems/INTERCOM.910055.git
+[submodule "910233 - TV ONTARIO - MiniCOM SYSTEM"]
+	path = 910233 - TV ONTARIO - MiniCOM SYSTEM
+	url = https://github.com/WardBeckSystems/INTERCOM.910233-TV-ONTARIO-MiniCOM-SYSTEM.git
+[submodule "910251 - CTV TELEVISION NETWORK LTD - 48 x 48 MicroCOM II INTERCOM SYSTEM"]
+	path = 910251 - CTV TELEVISION NETWORK LTD - 48 x 48 MicroCOM II INTERCOM SYSTEM
+	url = https://github.com/WardBeckSystems/INTERCOM.910251-CTV-TELEVISION-NETWORK-LTD-48-x-48-MicroCOM-II-INTERCOM-SYSTEM.git
+[submodule "910277 - UNITEL MOBILE VIDEO - CUSTOM INTERCOM"]
+	path = 910277 - UNITEL MOBILE VIDEO - CUSTOM INTERCOM
+	url = https://github.com/WardBeckSystems/INTERCOM.910277-UNITEL-MOBILE-VIDEO-CUSTOM-INTERCOM.git
+[submodule "910320"]
+	path = 910320
+	url = https://github.com/WardBeckSystems/INTERCOM.910320.git
+[submodule "920001"]
+	path = 920001
+	url = https://github.com/WardBeckSystems/INTERCOM.920001.git
+[submodule "920002"]
+	path = 920002
+	url = https://github.com/WardBeckSystems/INTERCOM.920002.git
+[submodule "920003 - CBC TORONTO BROADCAST CENTRE - STUDIO A-B1 96 X 96 MicroCOM II COMMUNICATIONS SY"]
+	path = 920003 - CBC TORONTO BROADCAST CENTRE - STUDIO A-B1 96 X 96 MicroCOM II COMMUNICATIONS SY
+	url = https://github.com/WardBeckSystems/INTERCOM.920003-CBC-TORONTO-BROADCAST-CENTRE-STUDIO-A-B1-96-X-96-MicroCOM-II-COMMUNICATIONS-SY.git
+[submodule "920007"]
+	path = 920007
+	url = https://github.com/WardBeckSystems/INTERCOM.920007.git
+[submodule "920008"]
+	path = 920008
+	url = https://github.com/WardBeckSystems/INTERCOM.920008.git
+[submodule "920018"]
+	path = 920018
+	url = https://github.com/WardBeckSystems/INTERCOM.920018.git
+[submodule "920256 - CROSSPOINT-TV CULTURA - 96 X 96 MicroCOM II COMMUNICATIONS SYSTEM"]
+	path = 920256 - CROSSPOINT-TV CULTURA - 96 X 96 MicroCOM II COMMUNICATIONS SYSTEM
+	url = https://github.com/WardBeckSystems/INTERCOM.920256-CROSSPOINT-TV-CULTURA-96-X-96-MicroCOM-II-COMMUNICATIONS-SYSTEM.git
+[submodule "920342 - Motorolla Central Switch Project No. (1of4)"]
+	path = 920342 - Motorolla Central Switch Project No. (1of4)
+	url = https://github.com/WardBeckSystems/INTERCOM.920342-Motorolla-Central-Switch-Project-No.-1of4.git
+[submodule "920380 - TCN9 - 96 X 96 MicroCOM II COMMUNICATIONS SYSTEM"]
+	path = 920380 - TCN9 - 96 X 96 MicroCOM II COMMUNICATIONS SYSTEM
+	url = https://github.com/WardBeckSystems/INTERCOM.920380-TCN9-96-X-96-MicroCOM-II-COMMUNICATIONS-SYSTEM.git
+[submodule "930007 - CICI-TV-CKNC-TV SUDBURY"]
+	path = 930007 - CICI-TV-CKNC-TV SUDBURY
+	url = https://github.com/WardBeckSystems/INTERCOM.930007-CICI-TV-CKNC-TV-SUDBURY.git
+[submodule "930010"]
+	path = 930010
+	url = https://github.com/WardBeckSystems/INTERCOM.930010.git
+[submodule "930018"]
+	path = 930018
+	url = https://github.com/WardBeckSystems/INTERCOM.930018.git
+[submodule "930032 - CTS"]
+	path = 930032 - CTS
+	url = https://github.com/WardBeckSystems/INTERCOM.930032-CTS.git
+[submodule "930044 - TORONTO BROADCAST CENTRE"]
+	path = 930044 - TORONTO BROADCAST CENTRE
+	url = https://github.com/WardBeckSystems/INTERCOM.930044-TORONTO-BROADCAST-CENTRE.git
+[submodule "930091 - TELE-METROPOLE - MiniCOM COMMUNICATIONS SYSTEM"]
+	path = 930091 - TELE-METROPOLE - MiniCOM COMMUNICATIONS SYSTEM
+	url = https://github.com/WardBeckSystems/INTERCOM.930091-TELE-METROPOLE-MiniCOM-COMMUNICATIONS-SYSTEM.git
+[submodule "930279"]
+	path = 930279
+	url = https://github.com/WardBeckSystems/INTERCOM.930279.git
+[submodule "930420 - CBC FREDERICTON"]
+	path = 930420 - CBC FREDERICTON
+	url = https://github.com/WardBeckSystems/INTERCOM.930420-CBC-FREDERICTON.git
+[submodule "930430"]
+	path = 930430
+	url = https://github.com/WardBeckSystems/INTERCOM.930430.git
+[submodule "940009 - KCET"]
+	path = 940009 - KCET
+	url = https://github.com/WardBeckSystems/INTERCOM.940009-KCET.git
+[submodule "940011"]
+	path = 940011
+	url = https://github.com/WardBeckSystems/INTERCOM.940011.git
+[submodule "940022 - CENTENNIAL COLLEGE"]
+	path = 940022 - CENTENNIAL COLLEGE
+	url = https://github.com/WardBeckSystems/INTERCOM.940022-CENTENNIAL-COLLEGE.git
+[submodule "940033 - CENTENNIAL COLLEGE"]
+	path = 940033 - CENTENNIAL COLLEGE
+	url = https://github.com/WardBeckSystems/INTERCOM.940033-CENTENNIAL-COLLEGE.git
+[submodule "940055 - TEN ENGINEERING"]
+	path = 940055 - TEN ENGINEERING
+	url = https://github.com/WardBeckSystems/INTERCOM.940055-TEN-ENGINEERING.git
+[submodule "940061"]
+	path = 940061
+	url = https://github.com/WardBeckSystems/INTERCOM.940061.git
+[submodule "940243 - Centennial College"]
+	path = 940243 - Centennial College
+	url = https://github.com/WardBeckSystems/INTERCOM.940243-Centennial-College.git
+[submodule "940246"]
+	path = 940246
+	url = https://github.com/WardBeckSystems/INTERCOM.940246.git
+[submodule "940249"]
+	path = 940249
+	url = https://github.com/WardBeckSystems/INTERCOM.940249.git
+[submodule "940294 - CBC Ottawa"]
+	path = 940294 - CBC Ottawa
+	url = https://github.com/WardBeckSystems/INTERCOM.940294-CBC-Ottawa.git
+[submodule "940443"]
+	path = 940443
+	url = https://github.com/WardBeckSystems/INTERCOM.940443.git
+[submodule "950006"]
+	path = 950006
+	url = https://github.com/WardBeckSystems/INTERCOM.950006.git
+[submodule "950014"]
+	path = 950014
+	url = https://github.com/WardBeckSystems/INTERCOM.950014.git
+[submodule "950020"]
+	path = 950020
+	url = https://github.com/WardBeckSystems/INTERCOM.950020.git
+[submodule "950021"]
+	path = 950021
+	url = https://github.com/WardBeckSystems/INTERCOM.950021.git
+[submodule "950049"]
+	path = 950049
+	url = https://github.com/WardBeckSystems/INTERCOM.950049.git
+[submodule "950125"]
+	path = 950125
+	url = https://github.com/WardBeckSystems/INTERCOM.950125.git
+[submodule "950226"]
+	path = 950226
+	url = https://github.com/WardBeckSystems/INTERCOM.950226.git
+[submodule "950271"]
+	path = 950271
+	url = https://github.com/WardBeckSystems/INTERCOM.950271.git
+[submodule "950278"]
+	path = 950278
+	url = https://github.com/WardBeckSystems/INTERCOM.950278.git
+[submodule "950341"]
+	path = 950341
+	url = https://github.com/WardBeckSystems/INTERCOM.950341.git
+[submodule "960134"]
+	path = 960134
+	url = https://github.com/WardBeckSystems/INTERCOM.960134.git
+[submodule "960163 - CBC OTTAWA"]
+	path = 960163 - CBC OTTAWA
+	url = https://github.com/WardBeckSystems/INTERCOM.960163-CBC-OTTAWA.git
+[submodule "960312"]
+	path = 960312
+	url = https://github.com/WardBeckSystems/INTERCOM.960312.git
+[submodule "960325 - CBC EHQ CUSTOM IFB MATRIX SYSTEM"]
+	path = 960325 - CBC EHQ CUSTOM IFB MATRIX SYSTEM
+	url = https://github.com/WardBeckSystems/INTERCOM.960325-CBC-EHQ-CUSTOM-IFB-MATRIX-SYSTEM.git
+[submodule "970081"]
+	path = 970081
+	url = https://github.com/WardBeckSystems/INTERCOM.970081.git
