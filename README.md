@@ -2,9 +2,9 @@
 
 The intercom jobs of Ward-Beck Systems (MicroCOM, MiniCOM, intercom matrices, IFB), one folder per job number (YY####).
 
-Every project is its own repository, a submodule here (`git clone --recurse-submodules`, or clone one project on its own). Built from `WBSps.ca/2026/Consoles` by `tools/make_project_repos.py`; every project is also in `jobs.csv`.
+Every project is its own repository, checked out here as a submodule in its own folder: this repo is the one home of its projects (`git clone --recurse-submodules`, or clone one project on its own). WBSps.ca references this index. Made by `tools/make_project_repos.py`; every project is also in `jobs.csv`.
 
-## 81 projects
+## 83 projects
 
 | Job | Year | Project | Files |
 |---|---|---|---|
@@ -89,6 +89,8 @@ Every project is its own repository, a submodule here (`git clone --recurse-subm
 | 960312 | 1996\|29 | [960312](https://github.com/WardBeckSystems/INTERCOM.960312) | 8 |
 | 960325 | 1996\|29 | [960325 - CBC EHQ CUSTOM IFB MATRIX SYSTEM](https://github.com/WardBeckSystems/INTERCOM.960325-CBC-EHQ-CUSTOM-IFB-MATRIX-SYSTEM) | 12 |
 | 970081 | 1997\|30 | [970081](https://github.com/WardBeckSystems/INTERCOM.970081) | 8 |
+| — |  | [Microcom](https://github.com/WardBeckSystems/Microcom) |  |
+| — |  | [Microcom-Simulator](https://github.com/WardBeckSystems/Microcom-Simulator) |  |
 
 ---
-© Ward-Beck Systems (Ward-Beck.com - Ward-Beck.ca) · archive by Anthony Peter Kuzub · [WBSps.ca](https://WBSps.ca) · [WBSps.Kuzub.com](https://WBSps.Kuzub.com)
+© Ward-Beck Systems (Ward-Beck.com - Ward-Beck.ca) · archive by Anthony Peter Kuzub · [WBSps.ca](https://WBSps.ca)
